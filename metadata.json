@@ -1,0 +1,5 @@
+{
+  "name": "Excel Content Planner AI",
+  "description": "A tool to auto-generate Scenarios, Sub-scenarios, and Keywords for Excel content plans using Gemini AI based on a reference row.",
+  "requestFramePermissions": []
+}
